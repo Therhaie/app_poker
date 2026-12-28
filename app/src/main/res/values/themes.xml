@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Poker_app" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#80E7BE</item>
+        <item name="colorOnPrimary">#07241E</item>
+        <item name="colorSurface">#15252B</item>
+        <item name="android:windowBackground">#0B151A</item>
+        <item name="android:statusBarColor">#0B151A</item>
+        <item name="android:navigationBarColor">#0B151A</item>
+    </style>
+</resources>
